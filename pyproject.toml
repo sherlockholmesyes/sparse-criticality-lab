@@ -12,7 +12,6 @@ license = "Apache-2.0"
 authors = [{ name = "Ilya Vodopolov" }]
 keywords = ["criticality", "sparse", "memory", "agents"]
 classifiers = [
-  "License :: OSI Approved :: Apache Software License",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3 :: Only",
 ]
